@@ -1,0 +1,37 @@
+Short Explanation / Design Choices
+
+Frontend
+
+Next.js App Router with client components ("use client") for dynamic pages.
+
+useParams() used for product detail routing.
+
+Axios handles API calls to backend endpoints.
+
+Role-based UI logic (Add Product button) implemented with localStorage JWT.
+
+Backend
+
+Node.js + Express with TypeScript for type safety.
+
+MongoDB used with Mongoose ORM.
+
+REST API endpoints for listing, fetching, adding products.
+
+Role-Based Access Control (RBAC) with JWT token.
+
+Input validation added for product IDs to prevent server errors.
+
+Database
+
+MongoDB stores products and user info.
+
+Seeder script used to insert 5 sample products for demo.
+
+UI & Styling
+
+Minimal design to focus on functionality.
+
+Primary buttons in #39B54A (assignment requirement).
+
+Clean grid layout for product cards.
